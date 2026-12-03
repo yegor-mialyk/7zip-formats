@@ -23,8 +23,8 @@
 LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
 
 VS_VERSION_INFO VERSIONINFO
-    FILEVERSION 1,0,0,26309
-    PRODUCTVERSION 1,0,0,26309
+    FILEVERSION 1,0,1,26336
+    PRODUCTVERSION 1,0,1,26336
     FILEFLAGSMASK VS_FFI_FILEFLAGSMASK
     FILEFLAGS 0x0L
     FILEOS VOS_NT_WINDOWS32
@@ -37,12 +37,12 @@ VS_VERSION_INFO VERSIONINFO
         {
             VALUE "CompanyName", "Yegor Mialyk"
             VALUE "FileDescription", "7-Zip HA Format Plugin"
-            VALUE "FileVersion", "1.0.0"
+            VALUE "FileVersion", "1.0.1"
             VALUE "LegalCopyright", "Copyright (C) 1995-2026, Yegor Mialyk. All Rights Reserved."
             VALUE "InternalName", "Ha"
             VALUE "OriginalFilename", "Ha.format"
             VALUE "ProductName", "7-Zip HA Format Plugin"
-            VALUE "ProductVersion", "1.0.0"
+            VALUE "ProductVersion", "1.0.1"
         }
     }
     BLOCK "VarFileInfo"

@@ -10,8 +10,10 @@ rc Ha.g.rc
 
 dcc32 Ha.pas -NSSystem;Winapi;Vcl -q -u..\..\Projects\Lib
 if %errorlevel% neq 0 exit /b 1
-ren Ha.dll Ha.x86.format
+ren Ha.dll Ha.x86.dll
+copy Ha.x86.dll Ha.x86.format
 
 dcc64 Ha.pas -NSSystem;Winapi;Vcl -q -u..\..\Projects\Lib
 if %errorlevel% neq 0 exit /b 1
-ren Ha.dll Ha.x64.format
+ren Ha.dll Ha.x64.dll
+copy Ha.x64.dll Ha.x64.format

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <assembly manifestVersion="1.0" xmlns="urn:schemas-microsoft-com:asm.v1">
   <assemblyIdentity type="win32" processorArchitecture="*"
-    name="YegorMialyk.7-Zip-Ha" version="1.0.0.26309"/>
+    name="YegorMialyk.7-Zip-Ha" version="1.0.1.26336"/>
   <description>7-Zip HA Format Plugin</description>
   <dependency>
     <dependentAssembly>

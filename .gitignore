@@ -1,0 +1,8 @@
+*.dcu
+*.RES
+*.res
+*.dll
+*.exe
+*.log
+
+releases

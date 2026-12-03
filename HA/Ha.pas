@@ -50,6 +50,8 @@ begin
       value.SetData(@HaGuid, SizeOf(TGUID));
     NArchive.NHandlerPropID.kSignature:
       value.SetData(@HaSignature, SizeOf(HaSignature));
+    NArchive.NHandlerPropID.kFlags:
+      value.SetUInt32(NArcInfoFlags.kStartOpen);
     NArchive.NHandlerPropID.kUpdate:
       value.SetBool(False);
   else
